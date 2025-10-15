@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Momentum 90 - Zamień Wiedzę w Dochód</title>
+    
+    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM5MzMzZWEiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMzYjgyZjYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZHk9Ii4zNWVtIiBmb250LXNpemU9IjkwIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0idXJsKCNnKSI+TTwvdGV4dD48L3N2Zz4=">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0F51SCQZZB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-0F51SCQZZB');
+    </script>
+
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '608714331228372');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=608714331228372&ev=PageView&noscript=1"
+    /></noscript>
+    <style>
+        /* Modern CSS Reset */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* 2025 Design System & Variables */
+        :root {
+            --color-background: #0A0A0F;
+            --color-primary: #9333ea; /* Vibrant Purple */
+            --color-secondary: #3b82f6; /* Vibrant Blue */
+            --color-text-primary: #F0F2F5;
+            --color-text-secondary: #A8B2C3;
+            --color-text-accent: #FFFFFF;
+            --color-success: #22c55e;
+            --color-danger: #ef4444;
+            --glow-color-primary: rgba(147, 51, 234, 0.4);
+            --glow-color-secondary: rgba(59, 130, 246, 0.4);
+
+            --font-primary: 'Figtree', sans-serif;
+            
+            --container-width: 1100px;
+            --border-radius: 16px;
+            --transition-speed: 0.3s;
+        }
+
+        @keyframes aurora-move-1 {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(20vw, 10vh) rotate(180deg); }
+            100% { transform: translate(0, 0) rotate(360deg); }
+        }
+
+        @keyframes aurora-move-2 {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(-20vw, -15vh) rotate(180deg); }
+            100% { transform: translate(0, 0) rotate(360deg); }
+        }
+        
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 20px var(--glow-color-primary), 0 0 10px var(--glow-color-secondary); }
+            50% { box-shadow: 0 0 35px var(--glow-color-primary), 0 0 15px var(--glow-color-secondary); }
+            100% { box-shadow: 0 0 20px var(--glow-color-primary), 0 0 10px var(--glow-color-secondary); }
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            background-color: var(--color-background);
+            color: var(--color-text-primary);
+            font-family: var(--font-primary);
+            font-size: 18px;
+            line-height: 1.7;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        /* Aurora Background Effect */
+        body::before, body::after {
+            content: '';
+            position: fixed;
+            z-index: -1;
+            filter: blur(100px);
+            opacity: 0.3;
+            pointer-events: none;
+        }
+        body::before {
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, var(--color-primary), transparent 60%);
+            top: -100px;
+            left: -100px;
+            animation: aurora-move-1 25s infinite ease-in-out;
+        }
+        body::after {
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, var(--color-secondary), transparent 60%);
+            bottom: -150px;
+            right: -150px;
+            animation: aurora-move-2 30s infinite ease-in-out;
+        }
+
+        /* General Layout & Typography */
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        section {
+            padding: 80px 0; /* Base padding */
+            overflow: hidden; /* Changed to hidden for animations */
+        }
+        section:first-of-type {
+            padding-top: 60px;
+        }
+
+        h1, h2, h3, h4 {
+            color: var(--color-text-accent);
+            line-height: 1.2;
+            font-weight: 700;
+            text-wrap: balance;
+            text-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+        h1 { font-size: clamp(2.8rem, 6vw, 4.5rem); }
+        h2 { 
+            font-size: clamp(2.2rem, 5vw, 3.2rem); 
+            text-align: center; 
+            margin-bottom: 60px;
+            padding-top: 120px; /* Increased top padding for headers */
+        }
+        #hero h1 { padding-top: 0; } /* Reset padding for hero h1 */
+        h3 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin-bottom: 20px;}
+        h4 { font-size: clamp(1.2rem, 3vw, 1.5rem); margin-bottom: 15px; color: var(--color-primary); }
+        p { color: var(--color-text-secondary); margin-bottom: 20px; max-width: 65ch; }
+        a { color: var(--color-primary); text-decoration: none; transition: color var(--transition-speed) ease; }
+        a:hover { color: var(--color-secondary); }
+        .text-center { text-align: center; }
+        .text-center p, .text-center .centered-paragraph { margin-left: auto; margin-right: auto; }
+
+        /* Glassmorphism Card Style */
+        .glass-card {
+            background: rgba(28, 30, 37, 0.5);
+            -webkit-backdrop-filter: blur(12px);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--border-radius);
+            padding: 40px;
+            transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease, border-color var(--transition-speed) ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 15px 45px rgba(0,0,0,0.2);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        .standalone-card {
+            margin-top: 120px; /* Extra space for standalone cards */
+        }
+
+        /* Buttons & CTAs */
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(45deg, var(--color-primary), var(--color-secondary));
+            color: #fff;
+            padding: 18px 36px;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            font-size: 18px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+            box-shadow: 0 0 25px var(--glow-color-primary);
+        }
+        .cta-button:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 0 40px var(--glow-color-primary), 0 0 20px var(--glow-color-secondary);
+        }
+        .cta-button.secondary {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: var(--color-text-accent);
+            box-shadow: none;
+        }
+        .cta-button.secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.5);
+            color: #fff;
+            box-shadow: none;
+        }
+        .cta-subtext {
+            display: block;
+            font-size: 14px;
+            margin-top: 10px;
+            color: var(--color-text-secondary);
+            opacity: 0.8;
+        }
+
+        /* Animation Classes */
+        .animate-on-scroll { opacity: 0; transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+        .slide-in-from-bottom { transform: translateY(50px); }
+        .slide-in-from-left { transform: translateX(-50px); }
+        .slide-in-from-right { transform: translateX(50px); }
+        .animate-on-scroll.is-visible { opacity: 1; transform: translate(0, 0); }
+        
+        /* Hero Section */
+        .hero { text-align: center; }
+        .hero-content { max-width: 900px; margin: 0 auto; }
+        .hero-benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 50px 0;
+        }
+        .benefit-card {
+            text-align: left;
+            padding: 20px;
+            background: rgba(255,255,255,0.05);
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+        }
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .benefit-card .icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            background: -webkit-linear-gradient(45deg, var(--color-primary), var(--color-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        /* Problem Section */
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .problem-grid .glass-card { padding: 30px; }
+        
+        /* Vision Section */
+        #vision-section {
+            margin-top: 80px;
+            padding: 60px;
+        }
+        #vision-section ul { list-style: none; padding: 0; margin-top: 30px; }
+        #vision-section li {
+            position: relative;
+            padding-left: 35px;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        #vision-section li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            top: -2px;
+            color: var(--color-primary);
+            font-size: 24px;
+        }
+
+        /* Solution Section */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .feature-card h4 { color: var(--color-text-accent); }
+        .feature-card h4 span {
+            background: -webkit-linear-gradient(45deg, var(--color-primary), var(--color-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: block;
+            font-weight: 700;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* Method Section */
+        .method-pillars {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        .pillar { text-align: center; }
+        .pillar .pillar-number {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--color-primary);
+            margin-bottom: 10px;
+        }
+
+        /* Social Proof Section */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+        .stat-item .number {
+            font-size: 3.5rem;
+            font-weight: 700;
+            background: -webkit-linear-gradient(45deg, var(--color-primary), var(--color-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+        }
+        .testimonials {
+            margin-top: 60px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .testimonial-card blockquote { border: none; padding: 0; font-style: italic; }
+        .testimonial-card .author { font-weight: bold; color: var(--color-text-accent); margin-top: 20px; }
+        
+        /* NEW Program Modules Section */
+        .modules-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+        .module-phase-card {
+            border-left: 4px solid var(--color-primary);
+        }
+        .module-phase-card .phase-title {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--color-primary);
+            margin-bottom: 5px;
+        }
+        .module-phase-card .phase-subtitle {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--color-text-accent);
+        }
+        .module-phase-card ul {
+            list-style: none;
+            padding-left: 0;
+            margin-top: 20px;
+        }
+        .module-phase-card li {
+            position: relative;
+            padding: 15px 0 15px 30px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .module-phase-card li:last-child {
+            border-bottom: none;
+        }
+        .module-phase-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 15px;
+            color: var(--color-success);
+            font-size: 20px;
+        }
+        .ai-boost {
+            display: block;
+            font-size: 0.9em;
+            color: var(--color-success);
+            opacity: 0.9;
+            margin-top: 8px;
+        }
+
+        /* Offer Section (NEW PRICING TABLE) */
+        .pricing-table {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 30px;
+            align-items: stretch;
+            margin-top: 50px;
+        }
+        .price-plan {
+            padding: 40px;
+            text-align: center;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .price-plan .plan-content {
+            flex-grow: 1;
+        }
+        .price-plan.recommended {
+            position: relative;
+            z-index: 1;
+            overflow: hidden;
+            transform: scale(1.05);
+            border: 1px solid var(--color-primary);
+            animation: pulse-glow 3s infinite ease-in-out;
+        }
+        .price-plan h3 { margin-bottom: 10px; }
+        .recommended-badge {
+            display: inline-block;
+            background: linear-gradient(45deg, var(--color-primary), var(--color-secondary));
+            color: #fff;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin: 20px 0 5px 0;
+        }
+        .price-plan ul {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+            text-align: left;
+        }
+        .price-plan ul li {
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+            font-size: 16px;
+        }
+        .price-plan ul li::before {
+            position: absolute;
+            left: 0;
+            top: 2px;
+            font-size: 20px;
+        }
+        .price-plan ul li.included::before {
+            content: '✅';
+            color: var(--color-success);
+        }
+        .price-plan ul li.excluded::before {
+            content: '❌';
+            opacity: 0.5;
+        }
+        .price-plan ul li.excluded {
+            color: var(--color-text-secondary);
+            opacity: 0.6;
+        }
+        .price-plan .cta-button { margin-top: auto; }
+
+        .why-turbo h3 { color: var(--color-text-accent); }
+        .why-turbo ul { list-style: none; padding-left: 0; margin-top: 20px; }
+        .why-turbo ul li { position: relative; padding-left: 30px; margin-bottom: 10px; }
+        .why-turbo ul li::before { content: '•'; position: absolute; left: 0; color: var(--color-primary); font-size: 24px; line-height: 1; }
+
+        .value-breakdown ul { list-style: none; padding: 0; margin-top: 20px; }
+        .value-breakdown li { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .value-breakdown li:last-child { border-bottom: none; }
+        .value-breakdown .total { font-weight: bold; font-size: 1.2rem; margin-top: 10px; border-top: 2px solid var(--color-primary); padding-top: 10px; }
+        
+        .investment-summary {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Delivery Path Section */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 60px auto;
+        }
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background: linear-gradient(var(--color-primary), var(--color-secondary));
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+            border-radius: 2px;
+            opacity: 0.3;
+        }
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            width: 50%;
+        }
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            right: -14px;
+            background-color: var(--color-background);
+            border: 4px solid var(--color-primary);
+            top: 25px;
+            border-radius: 50%;
+            z-index: 1;
+            box-shadow: 0 0 15px var(--glow-color-primary);
+        }
+        .timeline-item:nth-child(odd) { left: 0; }
+        .timeline-item:nth-child(even) { left: 50%; }
+        .timeline-item:nth-child(even)::after { left: -12px; }
+        .timeline-content { position: relative; }
+        
+        /* Guarantee Section */
+        .guarantee-box {
+            border: 2px dashed var(--color-success);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            margin-top: 40px;
+        }
+        .guarantee-split {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+            text-align: left;
+        }
+        
+        /* FAQ Section */
+        .faq-item {
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--border-radius);
+            background: rgba(28, 30, 37, 0.5);
+            -webkit-backdrop-filter: blur(12px);
+            backdrop-filter: blur(12px);
+        }
+        .faq-question {
+            width: 100%;
+            background: none;
+            border: none;
+            color: var(--color-text-accent);
+            padding: 20px 30px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-align: left;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-question::after {
+            content: '+';
+            font-size: 2rem;
+            transition: transform var(--transition-speed) ease;
+            color: var(--color-primary);
+        }
+        .faq-item.active .faq-question::after { transform: rotate(45deg); }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out;
+        }
+        .faq-answer p { padding: 0 30px 20px 30px; margin: 0;}
+        
+        /* Urgency Section */
+        .timer {
+            font-size: 3rem;
+            font-weight: bold;
+            margin: 20px 0;
+            letter-spacing: 5px;
+            background: -webkit-linear-gradient(45deg, var(--color-primary), var(--color-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* About me section */
+        #about .about-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 50px;
+            align-items: center;
+            text-align: left;
+        }
+        #about img {
+            width: 100%;
+            max-width: 350px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 0 40px var(--glow-color-primary);
+        }
+        
+        /* Final CTA Section */
+        .final-cta .cta-button { margin-top: 30px; }
+        .ps { margin-top: 40px; font-size: 16px; font-style: italic; color: var(--color-text-secondary); }
+        .ps p { max-width: 80ch; margin: 10px auto; }
+        
+        /* Footer */
+        footer {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding: 40px 0;
+            margin-top: 60px;
+            text-align: center;
+        }
+        footer ul { list-style: none; padding: 0; display: flex; justify-content: center; gap: 30px; }
+        
+        /* Responsive adjustments */
+        @media (max-width: 900px) {
+            .timeline::after { left: 12px; }
+            .timeline-item { width: 100%; padding-left: 60px; padding-right: 15px; }
+            .timeline-item:nth-child(even) { left: 0; }
+            .timeline-item::after { left: 0; }
+            .pricing-table { grid-template-columns: 1fr; }
+            .price-plan.recommended { transform: scale(1); }
+        }
+        @media (max-width: 768px) {
+            .hero-benefits-grid { grid-template-columns: 1fr; }
+            .modules-grid { grid-template-columns: 1fr; }
+            #about .about-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            #about img {
+                margin: 0 auto 30px auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main>
+        <section id="hero" class="container">
+            <div class="hero">
+                <div class="hero-content animate-on-scroll slide-in-from-bottom">
+                    <h1>Masz wiedzę, ale czujesz, że Twój potencjał się marnuje?</h1>
+                    <p class="text-center centered-paragraph" style="font-size: 1.5rem; color: var(--color-text-primary);">Pokażę Ci sprawdzony system, który zamieni Twój uwięziony potencjał lub chaotyczny solobiznes w maszynę generującą <strong>20 000 zł i więcej miesięcznie.</strong></p>
+                    <p class="text-center centered-paragraph">Zbuduj skalowalny biznes online (usługowy lub produktowy) oparty na tym, co już wiesz, pracując ≤ 2 godziny dziennie nad projektem – lub odzyskaj 100% pieniędzy.</p>
+                    
+                    <div class="hero-benefits-grid">
+                        <div class="benefit-card animate-on-scroll slide-in-from-left">
+                            <div class="icon">💰</div>
+                            <p>Pierwsi płacący klienci pojawią się już w 60 dni.</p>
+                        </div>
+                        <div class="benefit-card animate-on-scroll slide-in-from-bottom" style="transition-delay: 0.1s;">
+                            <div class="icon">🚀</div>
+                            <p>Bez skomplikowanego kodowania i zatrudniania agencji (dostajesz gotowe szablony „One-Click”).</p>
+                        </div>
+                        <div class="benefit-card animate-on-scroll slide-in-from-right" style="transition-delay: 0.2s;">
+                            <div class="icon">💡</div>
+                            <p>Odkryj swój unikalny pomysł na ofertę premium w 7 dni, nawet jeśli dziś masz w głowie pustkę lub chaos.</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#offer" class="cta-button">CHCĘ ZAMIENIĆ WIEDZĘ W DOCHODOWY BIZNES!</a>
+                    <span class="cta-subtext">Dostęp limitowany czasowo po obejrzeniu szkolenia. 100% bezpieczna transakcja.</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="problem" class="container">
+            <div class="text-center animate-on-scroll slide-in-from-bottom">
+                <h2>Czy to brzmi znajomo?</h2>
+            </div>
+            <div class="problem-grid">
+                <div class="glass-card animate-on-scroll slide-in-from-left" style="transition-delay: 0s;">
+                    <h4>„Nie jestem wystarczającym ekspertem…”</h4>
+                    <p>Masz 10 lat doświadczenia, ale gdy myślisz o własnej ofercie, czujesz syndrom oszusta. Myślisz: "kto zapłaci za moją wiedzę? Przecież są lepsi ode mnie".</p>
+                </div>
+                <div class="glass-card animate-on-scroll slide-in-from-bottom" style="transition-delay: 0.1s;">
+                    <h4>„Nie mam czasu ani siły po pracy…”</h4>
+                    <p>Wracasz po 8 godzinach, zajmujesz się domem, dziećmi i ostatnie, o czym marzysz, to kolejne godziny przed komputerem. Boisz się, że własny biznes to etat 2.0.</p>
+                </div>
+                <div class="glass-card animate-on-scroll slide-in-from-right" style="transition-delay: 0.2s;">
+                    <h4>„Mam milion pomysłów i nie wiem, co wybrać…”</h4>
+                    <p>Twoja głowa pęka od pomysłów na kursy, e-booki i usługi. Ten nadmiar wywołuje paraliż. Boisz się wybrać źle, zainwestować czas w coś, co nie wypali, i w rezultacie nie robisz nic.</p>
+                </div>
+                <div class="glass-card animate-on-scroll slide-in-from-left" style="transition-delay: 0.3s;">
+                    <h4>„Tonę w chaosie i darmowych poradach…”</h4>
+                    <p>Jeden "guru" każe robić rolki, drugi pisać na LinkedIn. Jeśli już działasz, to Twoje wysiłki są chaotyczne i nie przynoszą regularnych klientów. Czujesz, że tylko gasisz pożary.</p>
+                </div>
+                <div class="glass-card animate-on-scroll slide-in-from-bottom" style="transition-delay: 0.4s;">
+                    <h4>„Jestem NIETECHNICZNY/A…”</h4>
+                    <p>Wizja stawiania strony, podpinania płatności i automatyzacji maili Cię paraliżuje. Boisz się, że coś zepsujesz albo wydasz tysiące na agencję.</p>
+                </div>
+                <div class="glass-card animate-on-scroll slide-in-from-right" style="transition-delay: 0.5s;">
+                    <h4>„Nienawidzę sprzedawać…”</h4>
+                    <p>Sama myśl o promowaniu siebie i "wciskaniu" oferty wywołuje u Ciebie dyskomfort. Chcesz pomagać ludziom, a nie być nachalnym handlowcem.</p>
+                </div>
+            </div>
+            
+            <div class="text-center animate-on-scroll slide-in-from-bottom" style="margin-top: 80px;">
+                <h3>Wiem dokładnie, co czujesz. Też tam byłam.</h3>
+                <p>Pamiętam czasy, gdy po 15 latach w korporacji wracałam do domu zmęczona, sfrustrowana i z poczuciem, że cała moja wiedza jest warta tylko tyle, ile wynosiła miesięczna pensja. Chciałam więcej – więcej czasu dla rodziny, więcej wolności, więcej pieniędzy. Ale każda próba kończyła się tak samo: chaosem, przepalonymi pieniędzmi i poczuciem, że po prostu się do tego nie nadaję.</p>
+            </div>
+
+            <div id="vision-section" class="glass-card animate-on-scroll slide-in-from-bottom">
+                <h3 class="text-center">A teraz wyobraź sobie, że...</h3>
+                <ul>
+                    <li>Budzisz się rano, sprawdzasz kalendarz i widzisz **umówione, opłacone z góry sesje konsultingowe** oraz **nowe zamówienia na Twoje produkty**, które wpłynęły w nocy.</li>
+                    <li>Pracujesz nad swoim biznesem **tylko 2 godziny dziennie**, a resztę czasu poświęcasz rodzinie, pasjom lub… planowaniu kolejnych podróży.</li>
+                    <li>Zamiast czuć się jak oszust, z dumą patrzysz na **dziesiątki pozytywnych opinii od klientów premium**, którym Twoja wiedza i usługi realnie pomogły zmienić ich życie lub biznes.</li>
+                    <li>Masz **pełną kontrolę nad swoimi zarobkami**, a Twój dochód nie zależy od szefa czy przypadku, tylko od systemu, który działa dla Ciebie 24/7. Brzmi jak sen? Czytaj dalej.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="solution" class="container">
+            <div class="text-center animate-on-scroll slide-in-from-bottom">
+                <h2>Przedstawiam: Momentum 90</h2>
+                <p>Momentum 90 to sprawdzony system i kompletna mapa drogowa, która w 90 dni zamienia Twoją ukrytą wiedzę w skalowalną ofertę premium. To Twój **dożywotni zestaw narzędzi** i plan działania, który prowadzi Cię za rękę do pierwszych **20 000 zł (i więcej!) przychodu**.</p>
+                <p>**Dlaczego Momentum 90 jest inne?** Bo nie dodajemy Ci więcej wiedzy. My **WYDOBYWAMY (ekstrahujemy)** i monetyzujemy to, co JUŻ masz w głowie, za pomocą unikalnego mechanizmu.</p>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card glass-card animate-on-scroll slide-in-from-left">
+                    <h4><span>Mapa Ekspertyzy™ + AI-Copilot</span> → Koniec z syndromem oszusta i paraliżem decyzyjnym.</h4>
+                    <p>Nasz system pomoże Ci w mniej niż godzinę zmapować Twoją unikalną wiedzę. Jeśli masz za dużo pomysłów, pomoże Ci wybrać ten jeden, najbardziej dochodowy, i zamienić go w gotowy konspekt Twojej flagowej usługi, programu mentoringowego lub kursu. AI podpowie, jakich informacji brakuje, by stworzyć ofertę bez konkurencji.</p>
+                </div>
+                <div class="feature-card glass-card animate-on-scroll slide-in-from-right" style="transition-delay: 0.1s;">
+                    <h4><span>One-Click Stack™</span> → Koniec z lękiem technologicznym.</h4>
+                    <p>Otrzymujesz gotowy do importu szablon strony sprzedażowej na WordPress, skonfigurowany lejek w ActiveCampaign i integrację płatności. Wystarczy kilka kliknięć, by mieć profesjonalną wizytówkę online do sprzedaży **czegokolwiek**.</p>
+                </div>
+                <div class="feature-card glass-card animate-on-scroll slide-in-from-left" style="transition-delay: 0.2s;">
+                    <h4><span>Road-Map 12x7™</span> → Koniec z chaosem i prokrastynacją.</h4>
+                    <p>Dostajesz precyzyjny plan działania na każdy z 90 dni. Krótkie, 15-minutowe lekcje i jedno zadanie dziennie. Zero domysłów. Wiesz DOKŁADNIE, co robić, by pozyskać pierwszych klientów premium.</p>
+                </div>
+            </div>
+            
+            <div class="text-center animate-on-scroll slide-in-from-bottom" style="margin-top: 80px;">
+                <h3>Metoda Ekstrakcji Momentum™</h3>
+                <p>Tradycyjne kursy zawodzą, bo każą Ci się uczyć wszystkiego od zera. To jakbyś chciał zbudować dom, a ktoś dał Ci podręcznik do fizyki budowli. My dajemy Ci gotowe, prefabrykowane elementy i instrukcję montażu.</p>
+            </div>
+            <div class="method-pillars">
+                <div class="pillar glass-card animate-on-scroll slide-in-from-bottom" style="transition-delay: 0s;">
+                    <div class="pillar-number">1.</div>
+                    <h4>Ekstrakcja, nie Kreacja</h4>
+                    <p>Wydobywamy Twoją wiedzę i "pakujemy" ją w dochodową ofertę.</p>
+                </div>
+                <div class="pillar glass-card animate-on-scroll slide-in-from-bottom" style="transition-delay: 0.1s;">
+                    <div class="pillar-number">2.</div>
+                    <h4>Automatyzacja, nie Praca Ręczna</h4>
+                    <p>Wykorzystujemy AI i szablony, by 80% pracy wykonało się za Ciebie.</p>
+                </div>
+                <div class="pillar glass-card animate-on-scroll slide-in-from-bottom" style="transition-delay: 0.2s;">
+                    <div class="pillar-number">3.</div>
+                    <h4>Implementacja, nie Konsumpcja</h4>
+                    <p>Mierzymy Twój postęp realnymi wynikami (sprzedażą), a nie liczbą obejrzanych lekcji.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="proof" class="container">
+            <div class="text-center animate-on-scroll slide-in-from-bottom">
+                <h2>Zaufali nam specjaliści tacy jak Ty. Zobacz ich wyniki:</h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-item animate-on-scroll slide-in-from-bottom">
+                    <div class="number" data-target="6500">0</div>
+                    <p>specjalistów w mojej społeczności</p>
+                </div>
+                <div class="stat-item animate-on-scroll slide-in-from-bottom" style="transition-delay: 0.1s;">
+                    <div class="number" data-target="15">0</div>
+                    <p>lat doświadczenia w biznesie</p>
+                </div>
+                <div class="stat-item animate-on-scroll slide-in-from-bottom" style="transition-delay: 0.2s;">
+                    <div class="number" data-target="90">0</div>
+                    <p>marży na produktach cyfrowych</p>
+                </div>
+            </div>
+
+            <div class="testimonials">
+                <div class="testimonial-card glass-card animate-on-scroll slide-in-from-left">
+                    <blockquote>"Sprzedałam 4 pakiety mentoringowe po 5000 zł. W miesiąc. Jestem project managerem i myślałam, że mogę sprzedawać tylko swój czas na godziny. Mapa Ekspertyzy™ pomogła mi stworzyć 3-miesięczny program dla firm. To więcej niż moja pensja na etacie!"</blockquote>
+                    <p class="author">Katarzyna, 41 lat, Konsultantka Biznesowa, Wrocław</p>
+                </div>
+                <div class="testimonial-card glass-card animate-on-scroll slide-in-from-bottom" style="transition-delay: 0.1s;">
+                     <blockquote>Marek, 38-letni dietetyk, dzięki Momentum 90 w niecałe 3 miesiące zbudował listę 1200 maili i zarobił 19 040 zł na swoim pierwszym ebooku i pakietach konsultacji.</blockquote>
+                    <p class="author">Marek, 38 lat, Dietetyk</p>
+                </div>
+                <div class="testimonial-card glass-card animate-on-scroll slide-in-from-right" style="transition-delay: 0.2s;">
+                    <h4>Mini Case Study</h4>
+                    <p><strong>Przed:</strong> Ania, 35-letnia prawniczka. Miała ogromną wiedzę, ale paraliżował ją perfekcjonizm. Przez rok "planowała" uruchomienie własnej praktyki online.</p>
+                    <p><strong>Proces:</strong> Dzięki One-Click Stack™ w jeden wieczór postawiła profesjonalną stronę. Używając AI-Copilota, w 3 dni napisała serię eksperckich artykułów, które przyciągnęły pierwszych klientów.</p>
+                    <p><strong>Po:</strong> W 65 dni sprzedała 5 pakietów obsługi prawnej dla startupów, generując **pierwsze 25 000 zł przychodu.**</p>
+                </div>
+            </div>
+            <div class="text-center animate-on-scroll slide-in-from-bottom" style="margin-top: 60px;">
+                <a href="#offer" class="cta-button">DOŁĄCZ DO LUDZI, KTÓRZY OSIĄGAJĄ WYNIKI!</a>
+                <span class="cta-subtext">Zobacz, co dokładnie otrzymasz w pakiecie...</span>
+            </div>
+        </section>
+
+        <section id="program-modules" class="container">
+            <div class="text-center animate-on-scroll slide-in-from-bottom">
+                <h2>Co dokładnie znajdziesz w środku? Poznaj mapę drogową Momentum 90</h2>
+                <p class="centered-paragraph">Program jest podzielony na 3 proste Fazy, które przeprowadzą Cię od chaosu do pierwszych, regularnych przychodów. Każda lekcja to krótki, konkretny materiał wideo i jedno zadanie do wykonania, które możesz zrealizować z pomocą AI lub tradycyjnie.</p>
+            </div>
+            <div class="modules-grid animate-on-scroll slide-in-from-bottom">
+                
+                <div class="module-phase-card glass-card">
+                    <div class="phase-title">Faza 1: Fundament (Dni 1-30)</div>
+                    <h3 class="phase-subtitle">Od Chaosu do Klarowności: Twoja Oferta i Plan Działania</h3>
+                    <p>Zbudujemy solidne fundamenty Twojego biznesu. Pozbędziesz się chaosu i syndromu oszusta, tworząc krystalicznie czystą wizję tego, co, komu i za ile będziesz sprzedawać – niezależnie, czy to usługa, kurs, czy mentoring.</p>
+                    <ul>
+                        <li><strong>Mapa Ekspertyzy™:</strong> Wydobędziemy Twoją unikalną wiedzę i zamienimy ją w pomysł na dochodową ofertę, której nie da się skopiować.<br><span class="ai-boost">🚀 **AI-BOOST:** Użyjemy promptów AI, by przeanalizować Twoje kompetencje i znaleźć najbardziej dochodową niszę.</span></li>
+                        <li><strong>Idealny Klient Premium:</strong> Zdefiniujemy, kto jest Twoim idealnym klientem, gotowym zapłacić wysokie stawki, i gdzie go znaleźć.<br><span class="ai-boost">🚀 **AI-BOOST:** AI stworzy dla Ciebie szczegółową "personę" klienta, jego problemy i pragnienia.</span></li>
+                        <li><strong>Model Biznesowy i Wycena:</strong> Stworzymy model biznesowy, który pasuje do Twojego stylu życia i wycenimy Twoją ofertę tak, byś czuł/a się komfortowo, zarabiając godne pieniądze.</li>
+                    </ul>
+                </div>
+
+                <div class="module-phase-card glass-card">
+                    <div class="phase-title">Faza 2: Budowa (Dni 31-60)</div>
+                    <h3 class="phase-subtitle">Twój System Marketingowy: Maszyna do Zarabiania 24/7</h3>
+                    <p>Zbudujemy Twój system do zarabiania. Stworzymy prosty, ale skuteczny mechanizm, który będzie pracował dla Ciebie 24/7, przyciągając klientów i budując zaufanie, nawet gdy śpisz.</p>
+                    <ul>
+                        <li><strong>One-Click Stack™:</strong> Wdrożymy gotowe szablony Twojej profesjonalnej strony internetowej i lejka sprzedażowego bez pisania linijki kodu.<br><span class="ai-boost">🚀 **AI-BOOST:** AI napisze dla Ciebie wszystkie teksty na stronę, od nagłówków po opisy usług.</span></li>
+                        <li><strong>Lejek Marketingowy i Automatyzacje:</strong> Ustawimy automatyczne sekwencje mailowe, które będą edukować Twoich potencjalnych klientów i budować relację na autopilocie.</li>
+                        <li><strong>Tworzenie Treści z AI-Copilot™:</strong> Nauczysz się tworzyć wartościowe treści (posty, artykuły, wideo) w ułamku czasu, wykorzystując gotowe szablony i sztuczną inteligencję.</li>
+                    </ul>
+                </div>
+
+                <div class="module-phase-card glass-card">
+                    <div class="phase-title">Faza 3: Monetyzacja (Dni 61-90)</div>
+                    <h3 class="phase-subtitle">Sprzedaż i Skalowanie: Droga do 20 000 zł i Więcej</h3>
+                    <p>W ostatniej fazie skupimy się na tym, co najważniejsze – generowaniu przychodu. Uruchomimy Twoją pierwszą kampanię sprzedażową i nauczysz się, jak powtarzalnie osiągać i przekraczać cel 20 000 zł miesięcznie.</p>
+                    <ul>
+                        <li><strong>Strategia Sprzedaży & Uruchomienie:</strong> Poznasz proste, ale skuteczne strategie sprzedaży, które nie wymagają "wciskania". Uruchomimy Twoją pierwszą kampanię i zdobędziesz pierwszych płacących klientów.</li>
+                        <li><strong>Optymalizacja i Skalowanie:</strong> Przeanalizujemy wyniki i pokażę Ci, jak optymalizować procesy, by zarabiać więcej, pracując mniej.<br><span class="ai-boost">🚀 **AI-BOOST:** AI przeanalizuje dane z Twoich kampanii i podpowie, co poprawić, by zwiększyć zyski.</span></li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+        
+        <section id="ai-philosophy" class="container">
+            <div class="glass-card animate-on-scroll slide-in-from-bottom standalone-card">
+                <div class="text-center">
+                    <h3>AI jako Twój Osobisty Asystent, a nie Zastępca</h3>
+                    <p class="centered-paragraph">Wiele osób obawia się, że używanie AI odbierze im autentyczność. W Momentum 90 patrzymy na to inaczej. Nie uczymy, jak generować bezduszne, fałszywe treści. Uczymy, jak używać AI jako potężnej dźwigni, która wzmacnia **Twój unikalny głos i Twoją ekspertyzę.**</p>
+                    <p class="centered-paragraph">Pomyśl o AI jak o niezwykle zdolnym asystencie, który wykonuje za Ciebie 80% żmudnej pracy – research, tworzenie szkiców, analizę danych. Ale to Ty, ze swoją wiedzą, doświadczeniem i osobowością, nadajesz temu ostateczny, autentyczny kształt. To połączenie Twojej mądrości z mocą technologii jest sekretem, który pozwala osiągać spektakularne wyniki w rekordowym czasie.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="offer" class="container">
+            <div class="text-center animate-on-scroll slide-in-from-bottom">
+                <h2>Co dokładnie otrzymujesz, dołączając do Momentum 90?</h2>
+            </div>
+
+            <div class="pricing-table animate-on-scroll slide-in-from-bottom">
+                <div class="price-plan glass-card">
+                    <div class="plan-content">
+                        <h3>Pakiet START</h3>
+                        <p>(Dostęp na 12 miesięcy)</p>
+                        <ul>
+                            <li class="included">Pełny 90-dniowy System Momentum 90</li>
+                            <li class="included">Zestaw Szablonów "Click Stack" No-Code</li>
+                            <li class="included">Dostęp do Zamkniętej Grupy Wsparcia</li>
+                            <li class="included">Warsztat "Mapa Ekspertyzy™"</li>
+                            <li class="excluded">Biblioteka Promptów AI-Copilot</li>
+                            <li class="excluded">Comiesięczny update wideo</li>
+                            <li class="excluded">Dożywotni Dostęp i Wszystkie Aktualizacje</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="price">997 zł</div>
+                        <p>lub 3 raty 0% po 397 zł</p>
+                        <a href="https://kurs.mariasuchy.pl/zamowienie/?add-to-cart=8757&price-id=1" class="cta-button secondary">Wybieram START</a>
+                    </div>
+                </div>
+                <div class="price-plan recommended glass-card">
+                    <div class="plan-content">
+                        <div class="recommended-badge">NAJLEPSZY WYBÓR</div>
+                        <h3>Pakiet MOMENTUM TURBO</h3>
+                        <p>(Dostęp Dożywotni)</p>
+                        <ul>
+                            <li class="included">Pełny 90-dniowy System Momentum 90</li>
+                            <li class="included">Zestaw Szablonów "Click Stack" No-Code</li>
+                            <li class="included">Dostęp do Zamkniętej Grupy Wsparcia</li>
+                            <li class="included">Warsztat "Mapa Ekspertyzy™"</li>
+                            <li class="included">Biblioteka Promptów AI-Copilot <small>(Wartość: 1500 zł)</small></li>
+                            <li class="included">Comiesięczny update wideo <small>(Wartość: 2500 zł)</small></li>
+                            <li class="included">Dożywotni Dostęp i Wszystkie Aktualizacje <small>(Wartość: Bezcenna)</small></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="price">1497 zł</div>
+                        <p>lub 5 rat 0% po 299 zł</p>
+                        <a href="https://kurs.mariasuchy.pl/zamowienie/?add-to-cart=8169&price-id=1" class="cta-button">CHCĘ PAKIET TURBO!</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="why-turbo glass-card animate-on-scroll slide-in-from-bottom standalone-card">
+                <h3>Dlaczego niemal wszyscy wybierają pakiet TURBO?</h3>
+                <p>Spójrzmy na to z bliska. Wybierając pakiet START, otrzymujesz solidny fundament. Ale inwestując tylko 500 zł więcej, w pakiecie TURBO zyskujesz narzędzia o wartości co najmniej 4000 zł, które drastycznie przyspieszają Twoje wyniki:</p>
+                <ul>
+                    <li>Osobiste wsparcie na żywo i nowości, by nigdy nie utknąć.</li>
+                    <li>Gotowego AI-Copilota, który oszczędza setki godzin pracy.</li>
+                    <li>Dożywotni dostęp, który gwarantuje, że Twoja wiedza zawsze będzie aktualna.</li>
+                </ul>
+                <p style="margin-top: 20px;">To tak, jakbyś za cenę jednej konsultacji biznesowej otrzymał dostęp do mentora i technologii na całe życie.</p>
+            </div>
+
+            <div class="value-breakdown glass-card animate-on-scroll slide-in-from-bottom" style="margin-top: 30px;">
+                <h3>Całkowita wartość pakietu TURBO, który otrzymujesz:</h3>
+                <ul>
+                    <li><span>Pełny System Momentum 90</span> <span>4000 zł</span></li>
+                    <li><span>Biblioteka Promptów AI-Copilot</span> <span>1500 zł</span></li>
+                    <li><span>Szablony "Click Stack" No-Code</span> <span>2000 zł</span></li>
+                    <li><span>Warsztat "Mapa Ekspertyzy™"</span> <span>999 zł</span></li>
+                    <li><span>Comiesięczne Sesje Q&A (rocznie)</span> <span>2500 zł</span></li>
+                    <li><span>Społeczność "Momentum-Makers"</span> <span>1200 zł/rok</span></li>
+                    <li class="total"><span>Łączna Wartość:</span> <span>12 199 zł</span></li>
+                </ul>
+                <div class="investment-summary text-center" style="margin-top: 20px;">
+                    <p>Twoja inwestycja dzisiaj to nie 12 199 zł, ale jednorazowo <strong>1497 zł</strong>. Oszczędzasz <strong>10 702 zł</strong>.</p>
+                </div>
+            </div>
+
+            <div class="cost-vs-value glass-card animate-on-scroll slide-in-from-bottom" style="margin-top: 30px;">
+                <h3>Cena na wartość, nie koszt</h3>
+                <p>Zanim pomyślisz "1497 zł to sporo", zastanów się, ile kosztuje Cię stanie w miejscu?</p>
+                <ul>
+                    <li>Koszt agencji, która zbuduje Ci lejek: <strong>10 000+ zł.</strong></li>
+                    <li>Stracony przychód przez 3 miesiące zwłoki: <strong>60 000 zł</strong> (przy celu 20k/mies.).</li>
+                    <li>Koszt popełnionych błędów i przepalonych budżetów: <strong>Tysiące złotych.</strong></li>
+                </ul>
+                <p style="margin-top: 20px;">Twoja inwestycja zwraca się ponad 13-krotnie już w pierwszym miesiącu, w którym osiągniesz cel. To mniej niż koszt stworzenia jednej, prostej strony przez agencję.</p>
+            </div>
+        </section>
+        
+        <section id="delivery" class="container">
+            <div class="text-center animate-on-scroll slide-in-from-bottom">
+                <h2>Twoja 90-dniowa mapa do pierwszych 20 000 zł i więcej</h2>
+                <p>Oto sprawdzony plan, który zaprojektowaliśmy, by dać Ci wyniki w około 3 miesiące. Pamiętaj, to sugerowana ścieżka, a nie deadline. Dostęp do wszystkich kroków masz na zawsze, więc możesz dopasować tempo do swojego życia.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item animate-on-scroll slide-in-from-left">
+                    <div class="timeline-content glass-card">
+                        <h4>Krok 1: Natychmiastowy Dostęp</h4>
+                        <p>Chwilę po zakupie na Twoim mailu ląduje login i hasło do platformy oraz zaproszenie do naszej zamkniętej społeczności. Zaczynasz od razu.</p>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll slide-in-from-right">
+                    <div class="timeline-content glass-card">
+                        <h4>Krok 2: Pomysł i Fundament</h4>
+                        <p>W pierwszym tygodniu, dzięki Mapie Ekspertyzy™, masz już wybrany i zweryfikowany pomysł na ofertę. W kolejnych 3 tygodniach, za pomocą szablonów, uruchamiasz swoją stronę.</p>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll slide-in-from-left">
+                    <div class="timeline-content glass-card">
+                        <h4>Krok 3: Oferta i Pierwsi Klienci</h4>
+                        <p>W drugim miesiącu tworzysz swoją pierwszą, nieodpartą ofertę i używasz naszych skryptów, by zdobyć pierwszych płacących klientów.</p>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll slide-in-from-right">
+                    <div class="timeline-content glass-card">
+                        <h4>Krok 4: Skalowanie</h4>
+                        <p>W trzecim miesiącu optymalizujesz proces i uruchamiasz system pozyskiwania klientów na większą skalę, dążąc do osiągnięcia głównego celu finansowego.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="guarantee" class="container">
+            <div class="text-center animate-on-scroll slide-in-from-bottom">
+                <h2>Twoja inwestycja jest w 100% bezpieczna dzięki mojej Potrójnej Gwarancji Rezultatu</h2>
+                <p>Chcę, żebyś czuł się absolutnie pewnie, dołączając do Momentum 90. Dlatego całe ryzyko biorę na siebie.</p>
+            </div>
+            <div class="guarantee-box animate-on-scroll slide-in-from-bottom">
+                <div class="guarantee-split">
+                    <div class="guarantee-item">
+                        <h4>Gwarancja #1: 30 Dni na Testy "Bez Ryzyka"</h4>
+                        <p>Masz pełne 30 dni, aby przetestować program. Jeśli z jakiegokolwiek powodu uznasz, że to nie dla Ciebie – napisz do mnie maila, a ja zwrócę Ci 100% wpłaconej kwoty. Bez pytań. I tak, **zatrzymujesz wszystkie bonusy** jako prezent ode mnie.</p>
+                    </div>
+                    <div class="guarantee-item">
+                        <h4>Gwarancja #2: Gwarancja Rezultatu "Zrób-A-Damy"</h4>
+                        <p>Jestem tak pewna skuteczności tego systemu, że gwarantuję Ci wynik. Jeśli przerobisz cały materiał, wykonasz zadania, a mimo to w 90 dni nie zarobisz pierwszych 10 000 zł – zwrócę Ci 100% pieniędzy i **spotkam się z Tobą na konsultacji 1:1.**</p>
+                    </div>
+                    <div class="guarantee-item">
+                        <h4>Gwarancja #3: Gwarancja Wsparcia</h4>
+                        <p>Nie zostaniesz sam/a. Gwarantuję Ci dostęp do społeczności i moje wsparcie przez cały czas trwania programu. Jeśli utkniesz, będziesz mieć pytanie lub zwątpisz – jesteśmy tam, by Ci pomóc.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center animate-on-scroll slide-in-from-bottom" style="margin-top: 40px;">
+                <a href="#offer" class="cta-button">TAK, WCHODZĘ W TO! (ZERO RYZYKA)</a>
+                <span class="cta-subtext">Płatność zabezpieczona przez Stripe. Masz 30 dni na zwrot.</span>
+            </div>
+        </section>
+        
+        <section id="faq" class="container">
+            <div class="text-center animate-on-scroll slide-in-from-bottom">
+                <h2>Najczęściej Zadawane Pytania</h2>
+            </div>
+            <div class="faq-list animate-on-scroll slide-in-from-bottom">
+                <div class="faq-item">
+                    <button class="faq-question">Czy mam tylko 90 dni na ukończenie programu? Co jeśli pracuję i nie wyrobię się w tym czasie?</button>
+                    <div class="faq-answer"><p>Absolutnie nie! Dostęp do całego programu Momentum 90 i wszystkich przyszłych aktualizacji otrzymujesz DOŻYWOTNIO. Nazwa "Momentum 90" odnosi się do naszego sprawdzonego, 90-dniowego planu działania. Możesz realizować ten plan w swoim własnym tempie, bez żadnej presji.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Czy ten program jest tylko dla osób, które chcą tworzyć kursy online?</button>
+                    <div class="faq-answer"><p>Absolutnie nie! To częsty mit. Momentum 90 to system do monetyzacji wiedzy w dowolnej formie online: usługi konsultingowe, pakiety mentoringowe, warsztaty na żywo, programy grupowe, a także produkty cyfrowe. Nasza metoda jest uniwersalna.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Ile czasu dziennie realnie potrzebuję? Mam etat i dzieci.</button>
+                    <div class="faq-answer"><p>Program został zaprojektowany dla zapracowanych specjalistów. Wystarczy Ci 60-90 minut dziennie. Lekcje są krótkie (ok. 15 min), a większość pracy przyspieszają szablony i AI.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Kiedy zobaczę pierwsze pieniądze na koncie?</button>
+                    <div class="faq-answer"><p>Pierwsi płacący klienci powinni pojawić się w okolicach 60. dnia programu, po uruchomieniu Twojej oferty.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Co jeśli jestem totalnie "nietechniczny/a"? Poradzę sobie?</button>
+                    <div class="faq-answer"><p>Zdecydowanie tak! To program stworzony dla Ciebie. Dostajesz gotowe szablony "One-Click Stack" i wideo-instrukcje. Jeśli umiesz obsłużyć edytor tekstu, poradzisz sobie.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Próbowałem/am już MLM/dropshippingu. Czym to się różni?</button>
+                    <div class="faq-answer"><p>Tam sprzedawałeś/aś cudze produkty z niską marżą. Tutaj tworzysz własną, unikalną ofertę opartą na Twojej wiedzy. Masz 100% kontroli, budujesz własną markę i tworzysz realną wartość. To jest prawdziwy, skalowalny biznes.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="container">
+             <div class="animate-on-scroll slide-in-from-bottom about-content">
+                <img src="https://i.imgur.com/gA2G5a9.jpeg" alt="Maria Suchy">
+                <div>
+                    <h2>Cześć, tu Maria Suchy.</h2>
+                    <p>Jeszcze kilka lat temu byłam dokładnie w tym miejscu, w którym Ty jesteś teraz. Miałam 15 lat doświadczenia w dużej, zagranicznej firmie, stabilną pracę, ale też trójkę małych dzieci i poczucie, że ugrzęzłam. Wiedziałam, że stać mnie na więcej. Próbowałam wszystkiego – od dropshippingu po różne "cudowne" metody. Efekt? Stracony czas, pieniądze i rosnąca frustracja.</p>
+                    <p>Postanowiłam wziąć sprawy w swoje ręce. Zamiast szukać na zewnątrz, sięgnęłam do tego, co miałam w środku – do swojej wiedzy. Krok po kroku, pracując wieczorami, zbudowałam własny, dochodowy biznes online. Teraz moją misją jest pomóc takim specjalistom jak Ty uniknąć moich błędów. Skondensowałam całą moją wiedzę i systemy w <strong>Momentum 90</strong>. Nie jestem teoretykiem. Jestem praktykiem, który przeszedł tę samą drogę.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="upsell" class="container text-center glass-card animate-on-scroll slide-in-from-bottom standalone-card">
+             <div>
+                <h2>Co dalej, gdy osiągniesz swoje pierwsze 20 000 zł?</h2>
+                <p>To dopiero początek Twojej drogi. Po wdrożeniu planu z Momentum 90 i osiągnięciu sukcesu, otworzą się przed Tobą nowe możliwości: <strong>Momentum Mastermind</strong> dla absolwentów, którzy chcą skalować swoje biznesy do 100 000 zł i więcej, a dla najlepszych ścieżka do przekształcenia wiedzy w produkt <strong>SaaS</strong> lub sprzedaż licencji <strong>B2B</strong>. Dajemy Ci cały ekosystem do wzrostu.</p>
+            </div>
+        </section>
+
+        <section class="container text-center final-cta">
+            <div class="animate-on-scroll slide-in-from-bottom">
+                <h2>Masz przed sobą dwie drogi...</h2>
+                <p><strong>Droga #1:</strong> Możesz zamknąć tę stronę i wrócić do tego, co znasz. Do scrollowania social mediów, kolekcjonowania wiedzy, która nigdy nie zamienia się w działanie. Nic się nie zmieni.</p>
+                <p><strong>Droga #2:</strong> Możesz podjąć decyzję. Zainwestować w siebie i dołączyć do programu, który daje Ci sprawdzony plan, gotowe narzędzia i wsparcie społeczności. Możesz w 90 dni zbudować coś własnego, co da Ci wolność, pieniądze i satysfakcję.</p>
+                <p style="font-size: 1.2rem; margin-top: 30px;">Jeśli jesteś ambitnym specjalistą, który ma dość stania w miejscu i chcesz w końcu zamienić swoją wiedzę w realny, skalowalny biznes online... Wybór należy do Ciebie.</p>
+                
+                <a href="#offer" class="cta-button">TAK! CHCĘ ZACZĄĆ ZARABIAĆ NA SWOJEJ WIEDZY!</a>
+                <span class="cta-subtext">Dostęp dożywotni i natychmiastowy. 100% Gwarancji Satysfakcji.</span>
+
+                <div class="ps">
+                    <p><strong>P.S.</strong> Pamiętaj, Twoja inwestycja jest w pełni chroniona <strong>30-dniową gwarancją zwrotu pieniędzy bez zadawania pytań.</strong> Nie ryzykujesz absolutnie niczym.</p>
+                    <p><strong>P.P.S.</strong> Decydując się teraz, zyskujesz <strong>dożywotni dostęp do programu i bonusy o wartości 7590 zł</strong>, w tym bezcenny AI-Copilot i szablony One-Click Stack. Ta oferta jest limitowana czasowo.</p>
+                    <p><strong>P.P.P.S.</strong> Ile jeszcze zamierzasz czekać na "idealny moment"? Idealny moment jest TERAZ. Kliknij przycisk i zacznijmy Twoją transformację. Zobaczmy się w środku!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <ul>
+                <li><a href="https://mariasuchy.pl/polityka-prywatnosci/">Polityka Prywatności</a></li>
+                <li><a href="https://mariasuchy.pl/regulamin/">Regulamin</a></li>
+                <li><a href="mailto:kontakt@mariasuchy.pl">Kontakt</a></li>
+            </ul>
+            <p class="text-center" style="font-size: 14px; margin-top: 20px; opacity: 0.5;">&copy; 2025 Momentum 90. Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            // --- Animation on Scroll ---
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        
+                        // Check if the element is a number counter
+                        const numberElement = entry.target.querySelector('.number');
+                        if (numberElement && !numberElement.classList.contains('animated')) {
+                            animateValue(numberElement, 0, parseInt(numberElement.dataset.target, 10), 2000);
+                            numberElement.classList.add('animated');
+                        }
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.animate-on-scroll').forEach(el => {
+                observer.observe(el);
+            });
+            document.querySelectorAll('.stat-item').forEach(el => {
+                observer.observe(el);
+            });
+
+            // --- Number Counting Animation ---
+            function animateValue(obj, start, end, duration) {
+                let startTimestamp = null;
+                const step = (timestamp) => {
+                    if (!startTimestamp) startTimestamp = timestamp;
+                    const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                    obj.innerHTML = Math.floor(progress * (end - start) + start).toLocaleString('pl-PL');
+                    if(String(obj.dataset.target).includes('+')) {
+                        obj.innerHTML += '+';
+                    }
+                    if (progress < 1) {
+                        window.requestAnimationFrame(step);
+                    }
+                };
+                window.requestAnimationFrame(step);
+            }
+
+            // --- Accordion (FAQ & Modules) ---
+            function setupAccordion(containerSelector, itemSelector, headerSelector, contentSelector) {
+                const items = document.querySelectorAll(itemSelector);
+                items.forEach(item => {
+                    const header = item.querySelector(headerSelector);
+                    const content = item.querySelector(contentSelector);
+                    
+                    header.addEventListener('click', () => {
+                        const isActive = item.classList.contains('active');
+                        
+                        // Optional: close all others in the same accordion
+                        const parentContainer = item.closest(containerSelector);
+                        if (parentContainer) {
+                            parentContainer.querySelectorAll(itemSelector).forEach(i => {
+                                if (i !== item) {
+                                    i.classList.remove('active');
+                                    i.querySelector(contentSelector).style.maxHeight = null;
+                                }
+                            });
+                        }
+                        
+                        if (!isActive) {
+                            item.classList.add('active');
+                            content.style.maxHeight = content.scrollHeight + 'px';
+                        } else {
+                            item.classList.remove('active');
+                            content.style.maxHeight = null;
+                        }
+                    });
+                });
+            }
+
+            setupAccordion('.faq-list', '.faq-item', '.faq-question', '.faq-answer');
+            setupAccordion('.modules-accordion', '.module-item', '.module-header', '.module-content');
+
+        });
+    </script>
+</body>
+</html>
